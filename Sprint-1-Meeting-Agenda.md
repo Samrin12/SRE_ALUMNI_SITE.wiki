@@ -3,8 +3,9 @@ Date/Location: 13-September-2022 at 11:30 in CR601
 ## Information Updates/Reminders
 
 =============================
-In the next 6-8 weeks, we are going to work on a project.
 
+
+In the next 6-8 weeks, we are going to work on a project.
 
 Everyone should be able to use git, GitHub wiki, Trello, and Slack.
 
