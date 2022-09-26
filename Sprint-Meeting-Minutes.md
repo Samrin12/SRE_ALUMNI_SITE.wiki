@@ -9,7 +9,7 @@ GitHub repository | Flavia | 16/09/2022
 Front End | Flavia, Afra, Tiyasa, Jawad | 25/09/2022
 Database | Tiyasa, Jawad | 25/09/2022
 Documentation | Afra | 25/09/2022
-Sign Up | Jawad | 25/09/2022
+Sign Up | Flavia | 25/09/2022
 Sign In | Tiyasa | 25/09/2022
 Profile | Falvia | 25/09/2022
 About Us | Afra | 25/09/2022
