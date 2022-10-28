@@ -1,7 +1,7 @@
 Date/Location: 22-10-2022, ZOOM
-Attendees: Flavia, Afra, Tiyasa, Jawad
-Start Time: 9.00 PM
-End Time: 10.05 PM
+> Attendees: Flavia, Afra, Tiyasa, Jawad
+> Start Time: 9.00 PM
+> End Time: 10.05 PM
 
 # Progress:
 Meeting was fruitful. Almost maximum problem related with Installation , use and Other problems was successfully solved. Everyone's participations as well as cooperation was wonderfull.
