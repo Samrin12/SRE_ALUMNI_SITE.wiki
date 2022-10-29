@@ -19,7 +19,8 @@ We will create a new list in the Trello board for the Sprint-2. The to do list o
 
 Team members need to use slack to do all communications regarding the project.
 
-Team member Afra Zaman will maintain a github wiki pages to document project details.
+Scrum Master Afra Zaman will maintain a github wiki pages to document project details.
+Product Manager Flavia will maintain the scrum backlog.
 
 Tiyasa Tagore and Mir Jawad will be responsible for the front end part of the project.
 
